@@ -48,7 +48,7 @@ function makeChart(){document.getElementById('output').style.display='none';docu
  let waistW=widthFor(v.waist), hipW=widthFor(v.hip), hemW=widthFor(v.hem);
  let topY=20;
  let heightPx=Math.max(70,Math.min(190,v.length*4));
- let hipY=topY+heightPx*Math.max(0.05,Math.min(0.9,v.hipDepth/v.length)); // display positioning only; not a drafting rule
+ let hipY=topY+heightPx*(v.hipDepth/v.length); // preserve the entered depth-to-length ratio in this reference sketch only; not a drafting rule
  let bottomY=topY+heightPx;
  let leftWaist=160-waistW/2, rightWaist=160+waistW/2;
  let leftHip=160-hipW/2, rightHip=160+hipW/2;
