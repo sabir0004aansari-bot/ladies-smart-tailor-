@@ -30,3 +30,41 @@ The petticoat screen records fabric width and seam allowance as optional plannin
 5. Test the paper pattern and a sewn sample with an experienced tailor before describing the result as production-ready.
 
 Until those checks are complete, label diagrams as illustrative drafts and tell users not to cut fabric by measuring the screen or printed drawing.
+
+
+## Side-by-side reference check (not app formulas)
+
+Two public course texts give materially different six-piece constructions. The following arithmetic is only a transcription/check of their stated steps, using the same sample inputs to make the difference visible. It must not be combined into one hybrid pattern.
+
+### Method A — Usha Cutting & Tailoring Course, Chapter 22, pp. 79–80
+
+The chapter calls for waist, hip and total length; it states a 36-inch fabric-width assumption and 2.25 m fabric requirement. Its listed draft steps include:
+
+- O–A = full petticoat length − 2-inch belt
+- O–B = hip ÷ 2
+- B–E = hip ÷ 12 + 1 inch
+- A–D = hip ÷ 6
+- B–F = 1/2 inch, joined to E–F
+- Waist belt: 2 inches on fold; I–L = waist ÷ 2 + 3 inches on fold
+
+**Arithmetic check only:** for waist 28 in, hip 36 in and full length 40 in, these become O–A = 38 in, O–B = 18 in, B–E = 4 in, A–D = 6 in, B–F = 0.5 in, and belt I–L = 17 in. This is not a complete cut-ready layout; grain, fold, seam/hem allowances and actual fabric layout still need to be reconciled against the book diagram and a sample.
+
+Source: https://zippfield.com/cutting-and-tailoring-course-book.pdf (Chapter 22, pp. 79–80).
+
+### Method B — Level-4 Apparel, Made-ups and Home Furnishing, “Six Piece Petticoat,” pp. 181–182
+
+This text describes six pieces, with two centre pieces and four side pieces. It separately states its own example: waist 28 in, hip 36 in, full length 40 in, and 1.5- or 2-inch casing. Its draft instructions include:
+
+- 0–1 and 2–3 = full length + 2 inches
+- 0–2 and 3–1 = half round waist + 4 inches
+- 0–4 = hip ÷ 12
+- 3–5 = hip ÷ 6
+- 4–6 and 5–7 = 1/2 inch; join the specified points with slight curves
+
+**Arithmetic check only:** with the stated example, these become 42 in, 18 in, 3 in, 6 in and 0.5 in respectively. The same text says the top girth is 4–5 inches more than the waist and the bottom round is about twice the full length. Those are construction-specific statements, not universal ease rules.
+
+Source: https://rajshaladarpan.rajasthan.gov.in/SD1/Home/Public2/VocationalSchool/Textbook/12th_Apparel.pdf (pp. 181–182).
+
+### Implementation decision
+
+Do not use either method to drive the current Straight/Flared controls yet. They are separately documented six-piece constructions with different drafting steps and assumptions. Before implementing either one, a tailor must confirm the selected method, interpret its diagram, specify usable fabric width/fold/grain and allowances, and validate a sewn sample. The current app's measurement-responsive silhouette remains an illustrative diagram only.
